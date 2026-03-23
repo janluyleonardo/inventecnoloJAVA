@@ -1,0 +1,28 @@
+INSERT INTO `usuarios` (`Id`, `User`, `Password`, `Role`) VALUES (NULL, 'leonardo', '1234', 'Administrador');
+
+INSERT INTO `usuarios` (`Id`, `User`, `Password`, `Role`) VALUES (NULL, 'Patas', '1234', 'Usuario');
+
+INSERT INTO `usuarios` (`Id`, `User`, `Password`, `Role`) VALUES (NULL, 'Jalemoco', '1234', 'Usuario');
+
+INSERT INTO `productos` (`Id`, `NombreProducto`, `MarcaProducto`, `PrecioProducto`, `TipoProducto`) 
+VALUES (NULL, '', '', '', '');
+
+INSERT INTO `productos` (`Id`, `NombreProducto`, `MarcaProducto`, `PrecioProducto`, `TipoProducto`) 
+VALUES (NULL, 'Xiaomi redmi 9', 'Xiaomi', '614999', 'Celulares');
+
+INSERT INTO `productos` (`Id`, `NombreProducto`, `MarcaProducto`, `PrecioProducto`, `TipoProducto`) 
+VALUES (NULL, 'Batería portátil móvil.', 'Xiaomi', '14999', 'Accesorios') 
+
+INSERT INTO `productos` (`Id`, `NombreProducto`, `MarcaProducto`, `PrecioProducto`, `TipoProducto`) 
+VALUES (NULL, 'Cámara Segundaria Frontal Lenovo A2010', 'Lenovo', '25000', 'Repuestos') 
+
+DB inventario
+Table usuarios
+	Id
+	User
+	Password
+	Role
+
+
+video web
+	https://www.youtube.com/watch?v=3-6_VDIzW9g

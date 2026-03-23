@@ -1,0 +1,134 @@
+body{
+    background-image: linear-gradient(0deg, rgba(255, 255, 255,1) 0%, rgba(132, 132, 132,0.5) 85%);
+    background-attachment: fixed;
+   /* background-color:rgba(0, 0, 0, 0.4);
+    background-image: url("../IMG/computador.png") !important;
+    
+    background-size: 100% 100% ;  /*Este se utiliza si es una image o foto para que quede en el fondo completo
+    background-attachment: inherit;*/
+}
+#indexImg{
+    height: 280px;
+    width: 280px;
+}
+.boton{
+    background-color: rgb(27, 152, 171);
+    color: black;
+}
+.jumbotron{
+    background-color: #1aa1aa;
+    color:whitesmoke;
+}
+.panel-heading{
+    background-color: #1aa1aa !important;
+    color: whitesmoke!important;
+}
+.panel .body{
+    color: yellowgreen !important;/*#2b2b2b*/
+}
+.nabvar {
+    background-color: #1aa1aa !important;
+}
+#navbar li a:link, #navbar li a:visited{
+    color: whitesmoke !important;
+}
+#navbar li a:hover, #navbar li a:active{
+    color: #1ad1ff !important;
+}
+#formLogin{
+    background-color: rgba(0,0,0,0.05) !Important;
+    border: 2px solid transparent !Important;
+    margin: 10px 350px 10px 350px !Important;
+    box-shadow: 1px 1px 5px 1px rgba(0,0,0,1) !Important;
+}
+.navbar-brand:link, .navbar-brand:visited{
+    color: #1ad1ff !important;
+}
+.navbar-brand:hover, .navbar-brand:active{
+    color:#1ad1ff !important;
+}
+label{
+    color: #1ad1ff;
+    font-family: verdana;
+    font-size: 20px;
+    font-weight: bold;
+}
+/*estilos para el inventario*/
+div#Datos{
+    margin:auto;
+    width:860px;
+    height:250px;
+    background-color: rgba(0,0,0,0.05) !Important;
+    box-shadow: 1px 1px 5px 1px rgba(0,0,0,1) !Important;
+    text-align:center;
+    color:lightseagreen;
+    border-color: grey;
+    border-width: 10px;
+    border-radius: 10px;
+    text-align: center !Important;
+}
+.col-md-4{
+    width: 30% !Important;
+}
+.tablaRegistro{
+    /*border:2px solid white !Important;*/
+    background-color: rgba(0,0,0,0.05) !Important;
+    width:100% !Important;
+    text-align: center !Important;
+    color: whitesmoke !Important;
+}
+#inputTablaRegistro{
+    background-color: rgba(0,0,0,0.1) !Important;
+    color: rgba(255,255,255,1) !Important;
+    width: 95% !Important;
+    border-radius: 5px !Important;
+    text-indent: 10px !Important;
+    border: transparent !Important;
+}
+#inputTablaRegistro:focus{
+    outline: transparent !Important;
+    background-color: rgba(0,0,0,0.0) !Important;
+    border-bottom: 2px solid white !Important;
+}
+#BUTTON{
+    width:25% !Important;
+    height:100% !Important;
+    font-size: 20px !Important
+}
+div#titulo{
+    width: 99%;
+    color: blue;
+    background:rgba(0,0,0,0.5);
+    position: fixed;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+div.footer{
+    font-size: 15px !Important;
+    color: whitesmoke !Important;
+    
+    
+}
+table{
+    font-size:20px;
+    padding: 1px !important;
+    background: #5D7CAD;
+    border: solid 1px #0D2A58;
+}
+table th {
+      text-align: center;
+}
+.bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+      }
+
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
